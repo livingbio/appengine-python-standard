@@ -1,3 +1,10 @@
+Patch version install:
+
+```bash
+pip install "appengine-python-standard @ git+https://github.com/livingbio/appengine-python-standard@main"
+uv add "appengine-python-standard @ git+https://github.com/livingbio/appengine-python-standard@main"
+```
+
 # Google App Engine bundled services SDK for Python 3
 
 This is a release of the App Engine services SDK for Python 3.  It provides access to various services and API endpoints that were previously only available on the Python 2.7 runtime.
